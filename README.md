@@ -1,195 +1,191 @@
-# 👋 Hi, I'm Mobin Ghorbani!
+# Mobin Ghorbani 👨‍💻
+## Computer Science Student | Competitive Programmer | ML & AI Enthusiast
 
-> **Computer Science Student** | **Competitive Programmer** | **ML & AI Enthusiast**  
-> 🎓 University of Tehran | 📍 Tehran, Iran
+<div align="center">
 
-[![GitHub followers](https://img.shields.io/github/followers/VictimPickle?style=social)](https://github.com/VictimPickle)  
-[![GitHub User's stars](https://img.shields.io/github/stars/VictimPickle?style=social)](https://github.com/VictimPickle)
+![](https://img.shields.io/badge/C%2B%2B-Advanced-blue?style=flat-square&logo=cplusplus)
+![](https://img.shields.io/badge/Python-Advanced-green?style=flat-square&logo=python)
+![](https://img.shields.io/badge/JavaScript-Intermediate-yellow?style=flat-square&logo=javascript)
+![](https://img.shields.io/badge/SQL-Advanced-blue?style=flat-square&logo=postgresql)
+![](https://img.shields.io/badge/R-Intermediate-blue?style=flat-square&logo=r)
 
----
-
-## 🚀 About Me
-
-I'm passionate about **solving complex problems through algorithms, machine learning, and intelligent systems**. I believe in learning by building and sharing knowledge with the community.
-
-### Current Focus:
-- 🏆 **Competitive Programming** - Solving algorithmic challenges on Quera
-- 🤖 **Probabilistic AI** - HMM, Bayesian inference, state estimation
-- 📊 **Machine Learning** - Clustering, classification, regression models
-- 🔧 **Web Automation** - Selenium, data scraping, web applications
-- 💻 **Software Engineering** - Clean code, system design, best practices
+</div>
 
 ---
 
-## 💻 Tech Stack
+## 🎯 About Me
 
-```
-🔧 Languages:       C++ | Python | JavaScript | HTML/CSS | SQL
-📚 ML/Data:         NumPy | Pandas | Scikit-learn | Matplotlib | Jupyter
-⚙️ Tools:           Git | Docker | VS Code | Linux | GitHub Actions
-🎯 Specializations: Algorithms | Data Structures | Probabilistic Models | AI
-```
+**CS Student @ University of Tehran** | Ranked 209th in National University Entrance Exam (Konkoor) | Top 300 National Student Performer
+
+Passionate about solving complex algorithmic problems and building intelligent systems. Currently focused on competitive programming, machine learning applications, and full-stack development. Active contributor to various technical communities and peer mentor in mathematics.
 
 ---
 
-## 🏅 Featured Projects
+## 🔧 Technical Skills
 
-### 🤖 **[Robot Localization with HMM](https://github.com/VictimPickle/robot-localization-hmm)** ⭐ Featured
+### Languages (Proficiency)
+- **C++ (Advanced)**: Competitive programming, systems programming, algorithm implementation
+- **Python (Advanced)**: ML/Data Science, web scraping, automation, backend development
+- **JavaScript (Intermediate)**: Frontend development, interactive applications
+- **SQL (Advanced)**: Database design, complex queries, optimization
+- **R (Intermediate)**: Statistical analysis, data visualization
 
-**Advanced probabilistic robotics** - Grid-world robot position estimation using Hidden Markov Models with forward filtering and Viterbi decoding.
-
-✨ **Highlights:**
-- Bayesian filtering for real-time state estimation
-- Sophisticated transition & observation probability models  
-- Interactive visualization of belief distributions
-- Production-ready with comprehensive documentation
-
-**Tech:** Python | NumPy | Matplotlib  
-**Status:** ✅ Complete & Optimized
-
----
-
-### 🎮 **[Othello AI Game](https://github.com/VictimPickle/othello-ai-game)**
-
-**Complete game implementation** with multiple AI agents using advanced search algorithms.
-
-✨ **Highlights:**
-- Minimax algorithm with Alpha-Beta Pruning
-- Expectimax for game theory applications
-- Interactive GUI with game logic
-- Educational & production-ready
-
-**Tech:** Python  
-**Status:** ✅ Complete
+### Core Competencies
+- **Algorithms**: Dynamic Programming, Graph Algorithms, Greedy Algorithms, String Matching (KMP)
+- **Data Structures**: BST, Segment Trees, Tries, Union-Find, Heaps, Hash Tables
+- **Machine Learning**: Classification, Clustering, Recommendation Systems, Reinforcement Learning
+- **Web Technologies**: Flask, Selenium, BeautifulSoup, HTML/CSS
+- **Finance**: GARCH Models, Econometrics, Statistical Analysis
+- **Development**: Git, Linux, Docker fundamentals, CI/CD basics
 
 ---
 
-### 📊 **[Customer Clustering ML](https://github.com/VictimPickle/customer-clustering-ml)**
+## 📊 Featured Projects
 
-**Data science project** using multiple clustering algorithms for customer segmentation.
+### 🏆 [Problems-solved](https://github.com/VictimPickle/Problems-solved) ⭐⭐
+**Competitive Programming Solutions Library** | C++ | 100+ Problems
 
-✨ **Highlights:**
-- K-Means, Hierarchical, and DBSCAN comparison
-- Comprehensive statistical analysis
-- Visualization of clustering results
-- Real-world business application
+Comprehensive collection of algorithm solutions organized by category (DP, Graphs, Trees, etc.). Each solution includes complexity analysis and detailed comments. Used for learning and reference by competitive programmers.
 
-**Tech:** Python | Pandas | Scikit-learn | Jupyter  
-**Status:** ✅ Complete
+**Technologies**: C++17, Algorithm Design, Data Structures  
+**Key Topics**: DP, Graph Algorithms, String Matching, Advanced Data Structures
 
 ---
 
-### 🏠 **[Tehran Apartment Price Prediction](https://github.com/VictimPickle/tehran-apartment-price-ml)**
+### 🤖 [Movie Recommendation Systems](https://github.com/VictimPickle/movie-recommendation-systems)
+**ML Implementation** | Python | Content-Based & Collaborative Filtering
 
-**Real estate analysis** - Predicting apartment prices using regression models.
+Comprehensive implementation comparing two major recommendation algorithms using MovieLens dataset. Includes feature engineering, similarity metrics, evaluation frameworks, and performance benchmarking.
 
-✨ **Highlights:**
-- Data cleaning & feature engineering
-- Linear & polynomial regression models
-- Real-world Tehran apartment market data
-- Model evaluation & comparison
-
-**Tech:** Python | Pandas | Scikit-learn  
-**Status:** ✅ Complete
+**Technologies**: Python, Scikit-learn, Pandas, NumPy  
+**Algorithms**: TF-IDF, Cosine Similarity, Pearson Correlation
 
 ---
 
-### 🎬 **[IMDb Movie Scraper](https://github.com/VictimPickle/imdb-movie-Scraper)**
+### 🎮 [Othello AI Game](https://github.com/VictimPickle/othello-ai-game)
+**Game AI** | Python | Minimax & Alpha-Beta Pruning
 
-**Desktop application** for movie discovery with local database & web scraping.
+Complete Othello (Reversi) game implementation with multiple AI agents. Features Minimax algorithm, Alpha-Beta pruning for optimization, and interactive GUI for human-vs-AI gameplay.
 
-✨ **Highlights:**
-- Searches local JSON database efficiently
-- Scrapes IMDb for cast, crew, ratings, genres using Selenium
-- Modern GUI with tkinter
-- Auto-save functionality
-
-**Tech:** Python | Selenium | BeautifulSoup | tkinter  
-**Status:** ✅ Production-Ready
+**Technologies**: Python, Tkinter GUI  
+**Algorithms**: Minimax, Alpha-Beta Pruning, Game Theory
 
 ---
 
-### 🔐 **[C++ Expression Evaluator](https://github.com/VictimPickle/cpp-expression-evaluator)**
+### 📈 [Financial Econometrics Multiplatform](https://github.com/VictimPickle/financial-econometrics-multiplatform)
+**Finance Project** | Multiple Languages (VBA, MATLAB, Python, EViews, Stata)
 
-**Low-level systems programming** - Dynamic expression evaluation with type management.
+Stock return and risk analysis using GARCH models. Demonstrates ability to work across multiple platforms and statistical software.
 
-✨ **Highlights:**
-- Custom expression parser & evaluator
-- Dynamic typing system
-- Variable management
-- Advanced mathematical operations
-
-**Tech:** C++  
-**Status:** ✅ Complete
+**Technologies**: VBA, MATLAB, Python, EViews, Stata  
+**Concepts**: GARCH Modeling, Risk Analysis, Statistical Inference
 
 ---
 
-### 🏅 **[Competitive Programming Solutions](https://github.com/VictimPickle/Problems-solved)**
+## 📈 Repository Statistics
 
-**Organized algorithm solutions** from Quera platform with categorized implementations.
-
-✨ **Highlights:**
-- Dynamic Programming solutions
-- Graph algorithms (BFS, DFS, SCC, DSU)
-- String matching (KMP)
-- Advanced data structures
-- Well-documented & categorized
-
-**Tech:** C++  
-**Status:** 📚 Ongoing (100+ problems)
+- **15 Public Repositories**
+- **6+ Total Stars**
+- **100+ Algorithm Solutions**
+- **8 ML/AI Projects**
+- **All MIT Licensed**
+- **Actively Updated**
 
 ---
 
-## 🎯 Core Competencies
+## 🏆 Achievements & Recognition
 
-| Category | Skills | Level |
-|----------|--------|-------|
-| **Algorithms** | DP, Graphs, Greedy, Divide & Conquer | ⭐⭐⭐⭐⭐ |
-| **Data Structures** | Trees, Heaps, Graphs, DSU, Segment Trees | ⭐⭐⭐⭐⭐ |
-| **Machine Learning** | Classification, Clustering, HMM, Feature Engineering | ⭐⭐⭐⭐ |
-| **Python** | NumPy, Pandas, Scikit-learn, Matplotlib | ⭐⭐⭐⭐⭐ |
-| **C++** | STL, Competitive Programming, Systems | ⭐⭐⭐⭐⭐ |
-| **Web Tech** | Selenium, BeautifulSoup, Web Scraping | ⭐⭐⭐⭐ |
-| **Software Engineering** | Git, Clean Code, Documentation | ⭐⭐⭐⭐ |
+✅ Top 300 National Student Performer  
+✅ Ranked 209th in National University Entrance Exam (Konkoor)  
+✅ Active on Quera (Online Judge Platform)  
+✅ Peer Mentor in Mathematics Courses  
+✅ Course Representative/Attendance Coordinator  
+✅ Mastered Core Competitive Programming Topics (DP, Graphs, Trees, etc.)
 
 ---
 
-## 🚀 Current Goals
+## 📚 Currently Learning
 
-- ✅ Build production-quality projects with excellent documentation
-- ✅ Master competitive programming (1000+ problems target)
-- ✅ Deep dive into advanced ML (deep learning, NLP, CV)
-- ✅ Contribute to open-source projects
-- 🔄 Learn system design & scalable architecture
-- 🔄 Develop advanced data science portfolio
-- 🔄 Explore reinforcement learning applications
+🔄 **Advanced ML Frameworks**: TensorFlow, PyTorch  
+🔄 **Backend Development**: Flask, Django, Microservices  
+🔄 **Econometrics & Statistical Methods**: Advanced time-series analysis  
+🔄 **Open Source Contributions**: Contributing to established projects  
+🔄 **Preparing for Internships**: Building portfolio for international opportunities
 
 ---
 
-## 💡 Fun Facts About Me! 🎓
+## 📂 Repository Categories
 
-- 🧠 Fascinated by **how randomness and probability solve real-world problems**
-- 🎯 Believe in **learning by building**, not passive reading
-- ☕ Often code during **late-night study sessions** with coffee
-- 🏆 Love **competitive programming** and algorithmic challenges
-- 🤖 Interested in **AI that can explain itself** (interpretable ML)
-- 📖 Enjoy **unusable but fascinating facts** (makes learning fun!)
-- 🌙 Night owl programmer - **best ideas come after midnight**
+### Algorithms & Competitive Programming (1)
+- **Problems-solved**: 100+ categorized solutions
+
+### Machine Learning & AI (8)
+- Movie Recommendation Systems
+- Heart Disease Classification
+- Tehran Apartment Price Prediction
+- Customer Clustering Analysis
+- Statistical Methods (Wrestling Analysis)
+- Robot Localization (HMM)
+- MDP Grid World
+- MDP Mars Rover
+
+### Web Scraping & Automation (2)
+- IMDb Movie Scraper
+- Quera Problem Scraper
+
+### Game Development (1)
+- Othello AI Game
+
+### Finance & Econometrics (1)
+- Financial Analysis Multiplatform
+
+### Miscellaneous (2)
+- Expression Evaluator (C++)
+- C++ Utilities
 
 ---
 
-## 🔗 Connect With Me
+## 🤝 Let's Connect
 
-📧 **Email:** mobinghorbanihokmabad@gmail.com  
-🐙 **GitHub:** [VictimPickle](https://github.com/VictimPickle)  
-📍 **Location:** Tehran, Iran
+📧 **Email**: mobinghorbanihokmabad@gmail.com  
+💼 **GitHub**: [VictimPickle](https://github.com/VictimPickle)  
+🎯 **Quera Profile**: [Active Competitor](https://quera.ir/)  
+🏫 **University**: University of Tehran, Computer Science
+
+---
+
+## 💡 Philosophy
+
+> "Code is poetry written in logic"
+
+I believe in:
+- **Problem Solving**: Breaking down complex problems into manageable components
+- **Continuous Learning**: Always exploring new algorithms, techniques, and technologies
+- **Code Quality**: Writing clean, efficient, well-documented code
+- **Knowledge Sharing**: Helping others learn through mentoring and open-source contributions
+- **Curiosity**: Exploring diverse fields from competitive programming to finance to AI
+
+---
+
+## 📊 Skills Matrix
+
+| Skill | Proficiency | Proof |
+|---|---|---|
+| C++ Algorithms | ⭐⭐⭐⭐⭐ | 100+ Problems-solved repo |
+| Python ML | ⭐⭐⭐⭐⭐ | 8 ML projects |
+| Data Structures | ⭐⭐⭐⭐⭐ | Problems-solved categorization |
+| Web Scraping | ⭐⭐⭐⭐ | IMDb & Quera scrapers |
+| Game AI | ⭐⭐⭐⭐ | Othello game implementation |
+| SQL/Databases | ⭐⭐⭐⭐ | Multiple project databases |
+| Finance Analysis | ⭐⭐⭐⭐ | Multiplatform econometrics |
 
 ---
 
 <div align="center">
-  
-  ### "Code is poetry written for computers to execute and humans to understand."
-  
-  Made with ❤️ by Mobin | Always Learning 🚀
-  
+
+### ⭐ If you find my work helpful, consider starring my repositories!
+
+**Last Updated**: January 2026  
+Made with ❤️ by Mobin Ghorbani
+
 </div>
