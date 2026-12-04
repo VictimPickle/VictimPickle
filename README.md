@@ -12,7 +12,6 @@ Computer Science student at the University of Tehran, interested in artificial i
 | [Automata Simulator Suite](https://github.com/VictimPickle/automata-simulator-suite) | DFA and DPDA simulation, validation and language analysis |
 | [Financial Econometrics](https://github.com/VictimPickle/financial-econometrics-multiplatform) | Stock returns, risk analysis and cross-platform statistical computing |
 | [UT Dining Desktop](https://github.com/VictimPickle/UT-Dining-Desktop) | Python/PySide6 reservation assistant; preview release, offline-tested |
-| [Tehran Apartment Price Prediction](https://github.com/VictimPickle/tehran-apartment-price-ml) | Applied regression and feature engineering |
 | [Statistical Methods in Wrestling](https://github.com/VictimPickle/statistical-methods-wrestling) | Bayesian modeling and sports analytics |
 
 ## Technical interests
