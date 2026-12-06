@@ -6,6 +6,7 @@ Computer Science student at the University of Tehran, interested in artificial i
 
 | Project | Focus |
 | --- | --- |
+| [CineScope: Movie Recommendation Systems](https://github.com/VictimPickle/movie-recommendation-systems) | Sparse collaborative filtering, SVD, hybrid ranking, and an interactive recommendation lab benchmarked on 100,836 MovieLens ratings |
 | [Robot Localization with HMMs](https://github.com/VictimPickle/robot-localization-hmm) | Probabilistic filtering, Viterbi decoding and sensor models |
 | [Markov Decision Process Toolkit](https://github.com/VictimPickle/MDP-Gridworld) | Policy iteration and value iteration in deterministic and stochastic environments |
 | [Othello AI](https://github.com/VictimPickle/othello-ai-game) | Minimax, alpha-beta pruning, expectimax and interactive gameplay |
@@ -20,7 +21,7 @@ Computer Science student at the University of Tehran, interested in artificial i
 - **Algorithms:** dynamic programming, graph algorithms, data structures and game-tree search.
 - **Applied computing:** Python automation, C++, SQL, statistical analysis and econometrics.
 
-Additional work: [Movie Recommendation Systems](https://github.com/VictimPickle/movie-recommendation-systems), [C++ Expression Evaluator](https://github.com/VictimPickle/cpp-expression-evaluator), [Heart Disease ML Prediction](https://github.com/VictimPickle/Heart-Disease-ML-Prediction), and [Competitive Programming](https://github.com/VictimPickle/Problems-solved).
+Additional work: [C++ Expression Evaluator](https://github.com/VictimPickle/cpp-expression-evaluator), [Heart Disease ML Prediction](https://github.com/VictimPickle/Heart-Disease-ML-Prediction), and [Competitive Programming](https://github.com/VictimPickle/Problems-solved).
 
 ## Education
 
