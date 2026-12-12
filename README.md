@@ -8,11 +8,18 @@ I study Computer Science at the University of Tehran. I’m interested in how al
 - **Robot Localization** uses hidden Markov models to estimate a robot’s position from sensor readings and Viterbi decoding to reconstruct its most likely path. [Robot Localization with HMMs](https://github.com/VictimPickle/robot-localization-hmm)
 - **UT Dining** grew out of a practical problem at my university. The Chrome extension watches for lunch and dinner availability and reserves selected meals. The repository also includes an experimental Python/PySide6 desktop app. [UT Dining](https://github.com/VictimPickle/UT-Dining-Desktop)
 
+## Recent engineering work
+
+- **Flickside** is a multiplayer disc game with a Python/Pygame client and a C++ matchmaking server. I tested a full match with two local clients and added automated tests and GitHub Actions.
+- **University locker system** gives students a Persian-language website for submitting and tracking locker requests. I verified that the website and the original Google Form feed the same live waiting list.
+- **JobVision review tool** exports job listings to CSV, keeps track of which listings I select, and generates tailored LaTeX and PDF résumés for those listings.
+
 ## Algorithms and applied statistics
 
 | Project | What I explored |
 | --- | --- |
 | [MDP Gridworld](https://github.com/VictimPickle/MDP-Gridworld) | How value iteration and policy iteration choose actions in deterministic and stochastic environments |
+| [Connect Four Adversarial Search](https://github.com/VictimPickle/connect-four-adversarial-search) | A Python teaching project with interactive notebooks covering minimax, alpha-beta pruning, and expectimax. On a fixed depth-4 position, alpha-beta visited 445 nodes versus 2,674 for minimax and returned the same score. |
 | [Othello AI](https://github.com/VictimPickle/othello-ai-game) | How minimax, alpha-beta pruning, and expectimax guide moves in an interactive board game |
 | [Automata Simulator Suite](https://github.com/VictimPickle/automata-simulator-suite) | How finite and pushdown automata process inputs and recognize languages |
 | [Financial Econometrics](https://github.com/VictimPickle/financial-econometrics-multiplatform) | Stock returns and risk analysis across statistical computing platforms |
