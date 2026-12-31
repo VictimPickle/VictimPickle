@@ -1,38 +1,28 @@
 # Mobin Ghorbani
 
-I study Computer Science at the University of Tehran. I'm interested in applied machine learning, optimization, and how algorithms make decisions under uncertainty. My projects include recommender systems, Persian NLP, probabilistic modeling, and practical software engineering.
+I study computer science at the University of Tehran. I work on probabilistic models, recommender systems and Persian NLP. I use Python, C++ and SQL.
 
-## Selected projects
+[Email](mailto:mobinghorbanihokmabad@gmail.com) · [Repositories](https://github.com/VictimPickle?tab=repositories)
 
-| Project | Focus |
-| --- | --- |
-| [**CineScope**](https://github.com/VictimPickle/movie-recommendation-systems) | End-to-end movie discovery and recommendation lab. Compares collaborative filtering, SVD, hybrid ranking, and popularity baselines on 100,836 MovieLens ratings. |
-| [**Persian product review classification**](https://github.com/VictimPickle/QB12-AI-P03) | Team AI bootcamp project; my contribution focuses on NLP. Reproducible word/character TF-IDF and linear SVM pipeline, with an optional ParsBERT comparison, product-grouped evaluation, and offline tests. |
-| [**Iranian real estate market analysis**](https://github.com/VictimPickle/QB12-AI-P01) | Official team-project fork with original authorship and history preserved. My work covers construction-year statistics, rental trends, and joint clustering experiments; the analysis extension provides a reusable Python CLI and synthetic-data tests. |
-| [**Robot localization with HMMs**](https://github.com/VictimPickle/robot-localization-hmm) | Probabilistic filtering and Viterbi decoding for grid-based localization from noisy sensor observations. |
-| [**UT Dining**](https://github.com/VictimPickle/UT-Dining-Desktop) | A Chrome extension for the University of Tehran dining portal, with an experimental Python/PySide6 desktop app and simulated-portal tests. |
+## [Where is the robot?](https://victimpickle.github.io/robot-localization-hmm/)
 
-## Recent engineering work
+At step 36, the model misses the robot by two squares. The red arrow marks its actual position. The outline shows the model’s best guess.
 
-- **Flickside** is a multiplayer disc game with a Python/Pygame client and a C++ matchmaking server. I tested a full match with two local clients and added automated tests and GitHub Actions.
-- **University locker system** gives students a Persian-language website for submitting and tracking locker requests. I verified that the website and the original Google Form feed the same live waiting list.
-- **JobVision review tool** exports job listings to CSV, keeps track of which listings I select, and generates tailored LaTeX and PDF résumés for those listings.
+[![Filtering puts the robot in the wrong cell. Smoothing recovers its position using later sensor readings.](https://raw.githubusercontent.com/VictimPickle/robot-localization-hmm/main/docs/step-36.png)](https://victimpickle.github.io/robot-localization-hmm/)
 
-## Algorithms and applied statistics
+With only the readings available at that moment, the filter assigns **14.6%** probability to the correct cell. Using the full recording, the smoother assigns **89.2%**. I implemented both passes and Viterbi decoding over a sparse transition graph, then checked them against exhaustive path enumeration on a small grid.
 
-| Project | What I explored |
-| --- | --- |
-| [MDP Toolkit](https://github.com/VictimPickle/MDP-Gridworld) | Policy iteration and value iteration across Gridworld and Mars Rover finite-state planning models. |
-| [Connect Four Adversarial Search](https://github.com/VictimPickle/connect-four-adversarial-search) | A Python teaching project covering minimax, alpha-beta pruning, and expectimax. On a fixed depth-4 position, alpha-beta visited 445 nodes versus 2,674 for minimax and returned the same score. |
-| [Othello AI](https://github.com/VictimPickle/othello-ai-game) | Adversarial search and heuristic evaluation in a board game. |
-| [Automata Simulator Suite](https://github.com/VictimPickle/automata-simulator-suite) | Finite and pushdown automata and language recognition. |
-| [Financial Econometrics](https://github.com/VictimPickle/financial-econometrics-multiplatform) | Stock returns and regression analysis across statistical computing platforms. |
-| [Statistical Methods in Wrestling](https://github.com/VictimPickle/statistical-methods-wrestling) | Bayesian modeling applied to sports analytics. |
+[Replay the experiment](https://victimpickle.github.io/robot-localization-hmm/) · [Read the implementation](https://github.com/VictimPickle/robot-localization-hmm/blob/main/localization/inference.py) · [Compare sensor combinations](https://github.com/VictimPickle/robot-localization-hmm#how-much-does-each-sensor-help)
 
-I also work with Python, C++, and SQL. Additional projects include a [C++ expression evaluator](https://github.com/VictimPickle/cpp-expression-evaluator), [customer clustering](https://github.com/VictimPickle/customer-clustering-ml), [heart disease classification coursework](https://github.com/VictimPickle/Heart-Disease-ML-Prediction), and [competitive programming solutions](https://github.com/VictimPickle/Problems-solved). Explore my [public repositories](https://github.com/VictimPickle?tab=repositories) for more coursework and experiments.
+## Other experiments
 
-## Education and contact
+**[CineScope](https://github.com/VictimPickle/movie-recommendation-systems) · Movie recommendations**  
+I split 100,836 MovieLens ratings by time and ranked unseen films for 96 eligible test users. The strongest result came from a simple historical activity baseline. It scored **0.337 NDCG@10**, ahead of SVD at 0.254 and the validation-selected hybrid at 0.249. [Full results](https://github.com/VictimPickle/movie-recommendation-systems/blob/main/experiments/results.json)
 
-**University of Tehran** · Computer Science. I ranked 209th in the national university entrance exam (Konkoor).
+**[Persian product reviews](https://github.com/VictimPickle/QB12-AI-P03) · Text classification**  
+My part of this team project was predicting whether a reviewer recommends a product. I used word and character TF-IDF features with a linear SVM. Holding out entire products and removing repeated text across splits makes it harder for the classifier to rely on familiar reviews. [Evaluation tests](https://github.com/VictimPickle/QB12-AI-P03/blob/main/tests/test_reviews.py)
 
-[Email me](mailto:mobinghorbanihokmabad@gmail.com) · [GitHub](https://github.com/VictimPickle)
+**[UT Dining](https://github.com/VictimPickle/UT-Dining-Desktop) · Browser automation**  
+I built a Chrome extension for the university dining portal. It tracks meal availability and keeps a record of confirmed reservations across popup sessions. A simulated portal lets me [test the reservation flow](https://github.com/VictimPickle/UT-Dining-Desktop/tree/main/tests/chrome) without placing real orders.
+
+More work in [Markov decision processes](https://github.com/VictimPickle/MDP-Gridworld), [automata](https://github.com/VictimPickle/automata-simulator-suite) and [applied statistics](https://github.com/VictimPickle/statistical-methods-wrestling).
